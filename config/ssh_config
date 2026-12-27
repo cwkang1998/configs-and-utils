@@ -1,6 +1,11 @@
 Host github.com
-  User cwkang1998
-  IdentityFile ~/.ssh/github
+    User git
+    IdentityFile ~/.ssh/github
+    IdentitiesOnly yes
+    AddKeysToAgent yes
+
 Host gitlab.com
-  User cwkang1998
-  IdentityFile ~/.ssh/gitlab
+    User git
+    IdentityFile ~/.ssh/gitlab
+    IdentitiesOnly yes
+    AddKeysToAgent yes
