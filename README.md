@@ -1,33 +1,14 @@
 # Configs & Utils for development
 This repository contains and keep track of all the utilities I use for my own convenience.
 
-## Zsh Plugins
+## Neovim configuration
 
-### Current plugins that is being used in zsh
+The [LazyVim](https://www.lazyvim.org/) configuration is located at the [config/nvim](./config/nvim/) directory, and should be placed in `~/.config/nvim`.
 
-```sh
-plugins=(git nvm npm yarn pyenv python deno rust poetry zsh-autosuggestions zsh-syntax-highlighting docker docker-compose)
-```
+## Fonts
 
-Among them, these plugins does not come with omz, and are stored as submodule for this repo to allow easy configuration
-
-- zsh-syntax-highlighting
-- zsh-autosuggestions
-
-## Lunarvim configuration
-
-The configuration for lunarvim is located at the [config/lvim](./config/lvim/) directory. It currently have better support for the following languages:
-
-- Javascript/Typescript
-- Rust
-
-### DAP configuration
-
-For the supported languages, there are some dependencies that should be downloaded via Mason, namely:
-
-- js-debug-adapter (Javascript & Typescript)
-- Codelldb (Rust, C, C++)
-
+- [0xProto Nerd Font](./fonts/0xProto/)
+- [MesloLGS NF](./fonts/MesloLGS_NF/)
 
 ## Binary/Scripts
 ### git-acc
